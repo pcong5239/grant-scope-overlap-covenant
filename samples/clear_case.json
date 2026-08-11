@@ -1,0 +1,13 @@
+{
+  "case_id": "coastal-microplastic-pilot",
+  "proposal_text": "This public pilot will measure and reduce microplastic pollution entering coastal wetlands from municipal stormwater. The team will collect seasonal water and sediment samples at twelve outfalls, test low-cost capture inserts, publish removal-efficiency measurements, and deliver an open geospatial dashboard for local maintenance crews. The work does not study neuroscience, medical imaging, scientific literature synthesis, or automated meta-analysis.",
+  "proposal_sha256": "c27037b437210fb4ae48d5dcc2f4dffc6a1ac16f983094e2d920bd30a9f42e1b",
+  "candidate_appl_ids": [10982264],
+  "source_record": {
+    "project_num": "2R01MH096906-10",
+    "project_title": "Large-scale meta-analysis of functional MRI data",
+    "detail_url": "https://reporter.nih.gov/project-details/10982264"
+  },
+  "expected_status": "CLEAR",
+  "expectation_status": "PRE_DEPLOY_EXPECTATION_NOT_ON_CHAIN_EVIDENCE"
+}
